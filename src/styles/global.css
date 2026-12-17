@@ -415,6 +415,28 @@ ul.plain {
   font-size: 1.02em;
 }
 
+.prose table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  margin: var(--space-2) 0;
+}
+
+.prose th,
+.prose td {
+  padding: 0.45rem 0.7rem;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose th {
+  font-weight: 600;
+  border-bottom-width: 2px;
+}
+
 /* ---------- Code ---------- */
 
 pre {
